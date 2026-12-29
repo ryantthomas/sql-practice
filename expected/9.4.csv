@@ -1,0 +1,6 @@
+customer_id,name,OrderQTY,TotalAMT
+1,Ava Reed,4,700.00
+2,Ben Cole,2,800.00
+3,Cara Diaz,1,120.00
+5,Ava Reed,1,700.00
+4,Dev Shah,0,NULL

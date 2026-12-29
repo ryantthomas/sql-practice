@@ -1,0 +1,9 @@
+employee_id,name,manager_id,department,salary
+1,Maya Lin,NULL,Executive,200000
+2,Omar Fox,1,Sales,126000
+3,Priya Nair,1,Engineering,150000
+4,Leo Park,2,Sales,84000
+5,Nina West,2,Sales,84000
+6,Sam Ortiz,3,Engineering,130000
+7,Tess Hall,3,Engineering,130000
+8,Raj Bose,6,Engineering,155000

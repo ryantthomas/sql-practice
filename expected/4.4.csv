@@ -1,0 +1,9 @@
+EmployeeNM,ManagerNM
+Maya Lin,NULL
+Omar Fox,Maya Lin
+Priya Nair,Maya Lin
+Leo Park,Omar Fox
+Nina West,Omar Fox
+Sam Ortiz,Priya Nair
+Tess Hall,Priya Nair
+Raj Bose,Sam Ortiz
